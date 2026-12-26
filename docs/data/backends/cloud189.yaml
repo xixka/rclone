@@ -1,0 +1,29 @@
+backend: cloud189
+name: China Telecom Cloud189
+tier: Tier 4
+maintainers: External
+features_score: 5
+integration_tests: Unknown
+data_integrity: Hash
+performance: Unknown
+adoption: New
+docs: Full
+security: High
+virtual: false
+remote: 'TestCloud189:'
+features:
+- About
+- CanHaveEmptyDirectories
+- Copy
+- DirCacheFlush
+- DirMove
+- Move
+- OpenChunkWriter
+- Purge
+- PutStream
+- PutUnchecked
+- Shutdown
+- UserInfo
+hashes:
+- md5
+precision: 3153600000000000000

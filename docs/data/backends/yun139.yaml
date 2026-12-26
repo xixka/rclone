@@ -1,0 +1,27 @@
+backend: yun139
+name: China Mobile Yun139
+tier: Tier 4
+maintainers: External
+features_score: 4
+integration_tests: Unknown
+data_integrity: Other
+performance: Unknown
+adoption: New
+docs: Full
+security: High
+virtual: false
+remote: 'TestYun139:'
+features:
+- About
+- CanHaveEmptyDirectories
+- Copy
+- DirCacheFlush
+- DirMove
+- Move
+- OpenChunkWriter
+- Purge
+- PutStream
+- PutUnchecked
+hashes:
+- sha256
+precision: 3153600000000000000

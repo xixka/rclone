@@ -37,6 +37,8 @@ docs = [
     "b2.md",
     "box.md",
     "cache.md",
+    "yun139.md",
+    "cloud189.md",
     "chunker.md",
     "cloudinary.md",
     "sharefile.md",

@@ -35,6 +35,8 @@ See the following for detailed instructions for
 - [Amazon S3](/s3/)
 - [Backblaze B2](/b2/)
 - [Box](/box/)
+- [China Mobile Yun139](/yun139/) - China Mobile cloud drive (移动云盘)
+- [China Telecom Cloud189](/cloud189/) - China Telecom cloud drive (天翼云盘)
 - [Chunker](/chunker/) - transparently splits large files for other remotes
 - [Citrix ShareFile](/sharefile/)
 - [Compress](/compress/)
